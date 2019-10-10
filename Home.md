@@ -22,3 +22,25 @@ Detailed information for each lab can be found in the corresponding lab director
 * Dec. 3	Student presentations (239 GortL)
 * Dec. 5	Student presentations (239 GortL)
 * Dec. 10	Final Exam (239 GortL) 
+
+## Basic information: How to access MSI FAQs
+
+Log on to MSI using ssh in a mac terminal or through PuTTy on a PC.
+
+If you are logging in from home you will need use a VPN. [See MSI FAQ about the University VPN here.](https://www.msi.umn.edu/support/faq/why-cant-i-ssh-msi-machine)
+
+Change groups if you are a member of another group. [MSI directions here.](https://www.msi.umn.edu/support/faq/how-do-i-change-groups)
+
+
+You can see your current group with the following command.
+
+```id -ng```
+
+If your group is not currently bioc5361, run the following command.
+
+```newgrp bioc5361```
+
+This command will last for the length of your login session. Follow the instructions at the link above if you want to make the change permanently.
+
+
+
