@@ -7,8 +7,8 @@ This page is the central starting point for all things related to the laboratory
 Detailed information for each lab can be found in the corresponding lab directory.
 
 * Oct. 17	CompuLab1: [Introduction to computation for biology](https://github.com/abbycole/BioC5361_2019/tree/master/Lab1)
-* Oct. 22	CompuLab2: [R and RStudio basics and data structures with Swirl](https://github.com/abbycole/BioC5361_2019/tree/master/Lab2)
-* Oct. 24	CompuLab3: Data organization on your computer and in R (Johnson)
+* Oct. 22	CompuLab2: [Data organization and R and RStudio basics](https://github.com/abbycole/BioC5361_2019/tree/master/Lab2)
+* Oct. 24	CompuLab3: Reproducible data science (Johnson)
 * Oct. 29	CompuLab4: Data visualization in R using ggplot2 (Johnson) 
 * Oct. 31	CompuLab5: Introduction to MSI and command line basics (Johnson)
 * Nov. 5	CompuLab6: Useful tools for using MSI (Putty/Filezilla) (Johnson)
